@@ -1,0 +1,66 @@
+Trader Performance vs Market Sentiment — Project Summary
+🔹 Methodology
+
+This project analyzes the relationship between trader behavior and market sentiment using historical trading data and Fear & Greed Index sentiment data.
+
+Data Cleaning & Preparation
+
+Converted timestamps to datetime format
+
+Merged trader data with daily sentiment classification
+
+Removed missing values and duplicates
+
+Feature Engineering
+
+Created profit_bucket as target variable (next-day profit/loss)
+
+Calculated behavioral features:
+
+Total trades per trader
+
+Win rate
+
+Average PnL
+
+Trade size (USD)
+
+Predictive Modeling
+
+Built a Logistic Regression model
+
+Predicted next-day trader profitability
+
+Evaluated performance using accuracy score
+
+Clustering
+
+Applied KMeans clustering (k=3)
+
+Grouped traders into behavioral archetypes
+
+Analyzed cluster-level performance metrics
+
+🔹 Key Insights
+
+Traders show varying profitability patterns based on behavior.
+
+High trade frequency traders tend to show higher volatility.
+
+Higher win-rate traders generally achieve more stable average PnL.
+
+Sentiment classification influences average profitability trends.
+
+Aggressive traders (large trade size + high frequency) experience higher risk exposure.
+
+🔹 Strategy Recommendations
+
+During extreme fear/greed periods, reduce high-leverage exposure.
+
+Identify and support high win-rate traders for strategic scaling.
+
+Risk-control strategies should be applied to aggressive trader clusters.
+
+Behavioral segmentation can improve personalized risk management.
+
+Sentiment-aware trading strategies may enhance profitability stability.
